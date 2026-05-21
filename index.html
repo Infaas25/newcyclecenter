@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="New Cycle Center - Bicycle sales, spare parts, wholesale and professional repair services since 1996.">
+<meta name="keywords" content="Bicycle Shop, Cycle Repair, Bicycle Spare Parts, Wholesale Bicycles, Sri Lanka Cycle Shop">
+<meta name="author" content="New Cycle Center">
+<title>New Cycle Center | Bicycle Sales & Repair</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f4f4f4;
+color:#222;
+line-height:1.7;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.92);
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+nav h1{
+color:#f5c518;
+font-size:28px;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#f5c518;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),
+url('https://images.unsplash.com/photo-1511994298241-608e28f14fde?q=80&w=1600&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero h2{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:35px;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#f5c518;
+color:black;
+text-decoration:none;
+font-weight:600;
+border-radius:50px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+background:#ffd84d;
+}
+
+section{
+padding:90px 8%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.section-title p{
+color:#666;
+font-size:18px;
+}
+
+.about{
+background:white;
+}
+
+.about-content{
+max-width:1000px;
+margin:auto;
+text-align:center;
+font-size:18px;
+color:#555;
+}
+
+.services{
+background:#111;
+color:white;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1f1f1f;
+padding:35px;
+border-radius:20px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+background:#292929;
+}
+
+.card h3{
+margin:20px 0;
+color:#f5c518;
+}
+
+.card p{
+color:#ccc;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.gallery-grid img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+transition:0.3s;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.03);
+}
+
+.stats{
+background:#f5c518;
+color:black;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.stat-box h3{
+font-size:52px;
+}
+
+.contact{
+background:#111;
+color:white;
+}
+
+.contact-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+max-width:1100px;
+margin:auto;
+}
+
+.contact-box{
+background:#1d1d1d;
+padding:35px;
+border-radius:20px;
+}
+
+.contact-box h3{
+margin-bottom:15px;
+color:#f5c518;
+}
+
+.contact-box p,a{
+color:#ddd;
+text-decoration:none;
+}
+
+iframe{
+width:100%;
+height:350px;
+border:none;
+border-radius:20px;
+margin-top:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:18px 22px;
+border-radius:50px;
+font-weight:600;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+z-index:999;
+}
+
+footer{
+background:black;
+color:#999;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h2{
+font-size:46px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>New Cycle Center</h1>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<h2>New Cycle Center</h2>
+
+<p>
+Trusted Bicycle Sales, Spare Parts & Repair Services Since 1996
+</p>
+
+<a href="#contact" class="btn">Contact Us</a>
+
+</div>
+</section>
+
+<section class="about" id="about">
+
+<div class="section-title">
+<h2>About Our Company</h2>
+<p>Over 30 Years of Experience in the Bicycle Industry</p>
+</div>
+
+<div class="about-content">
+
+<p>
+Established in 1996, New Cycle Center specializes in the wholesale, retail, and repair of bicycles and bicycle spare parts. With decades of industry experience, we supply a wide range of high-quality bicycles, accessories, components, and replacement parts to retailers, institutions, and individual customers.
+</p>
+
+<br>
+
+<p>
+Our services include professional bicycle maintenance, repair, and technical support handled by skilled technicians. We are committed to delivering reliable products, competitive pricing, and excellent customer service, making us a trusted name in the bicycle industry for over 30 years.
+</p>
+
+</div>
+
+</section>
+
+<section class="services" id="services">
+
+<div class="section-title">
+<h2>Our Services</h2>
+<p>Complete Bicycle Solutions Under One Roof</p>
+</div>
+
+<div class="service-grid">
+
+<div class="card">
+<h3>Bicycle Sales</h3>
+<p>Premium bicycles for kids, adults, sports, and daily transportation.</p>
+</div>
+
+<div class="card">
+<h3>Spare Parts</h3>
+<p>Wide range of bicycle components, accessories, and replacement parts.</p>
+</div>
+
+<div class="card">
+<h3>Repair Services</h3>
+<p>Professional repair and maintenance handled by experienced technicians.</p>
+</div>
+
+<div class="card">
+<h3>Wholesale Supply</h3>
+<p>Reliable wholesale supply for retailers and institutions.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<div class="section-title">
+<h2>Our Gallery</h2>
+<p>Professional Bicycle Sales & Service Center</p>
+</div>
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stats-grid">
+
+<div class="stat-box">
+<h3>30+</h3>
+<p>Years Experience</p>
+</div>
+
+<div class="stat-box">
+<h3>5000+</h3>
+<p>Customers Served</p>
+</div>
+
+<div class="stat-box">
+<h3>1000+</h3>
+<p>Products & Parts</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<div class="section-title">
+<h2>Contact Us</h2>
+<p>Visit New Cycle Center Today</p>
+</div>
+
+<div class="contact-container">
+
+<div class="contact-box">
+<h3>Business Information</h3>
+
+<p><strong>Business Name:</strong> New Cycle Center</p>
+<p><strong>Phone:</strong> +94 761 319 915</p>
+
+<br>
+
+<p>
+<strong>Google Maps:</strong><br>
+<a href="https://maps.app.goo.gl/wV7LnqmDAd5ZXFb39" target="_blank">
+Open Business Location
+</a>
+</p>
+
+<br>
+
+<p>
+Customers can directly contact and locate your business online through this website.
+</p>
+
+</div>
+
+<div class="contact-box">
+
+<h3>Location Map</h3>
+
+<iframe 
+src="https://www.google.com/maps?q=New%20Cycle%20Center&output=embed">
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/94761319915" target="_blank">
+WhatsApp Us
+</a>
+
+<footer>
+© 2026 New Cycle Center. All Rights Reserved.
+</footer>
+
+</body>
+</html>
